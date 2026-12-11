@@ -1,0 +1,21 @@
+BOOKSHELF - QUICK START
+
+1) Extract this ZIP (right-click > Extract All) and open the extracted folder.
+   You should see: backend, frontend, docker-compose.yml, README.md
+2) Start Docker Desktop and wait until it says "Engine running".
+3) Open a terminal in this folder and run:
+      docker compose up --build
+4) Open http://localhost:3000
+5) Log in as the demo admin:
+      email:    admin@bookshelf.com
+      password: Admin@12345
+   or click "Create an account" to sign up as a member.
+6) Stop with Ctrl + C, then:  docker compose down
+
+Without Docker: see "Run locally without Docker" in README.md
+(IntelliJ: open the backend folder and run BookShelfApplication; frontend: npm install, npm run dev).
+
+For API testing import docs/BookShelf-Postman-Collection.json into Postman.
+
+The demo admin and the development secrets are for local use only.
+Change them before deploying anywhere public.
